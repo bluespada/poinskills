@@ -45,4 +45,4 @@ description: >-
 ## Finish
 - Walk `references/prd-checklist.md` and report every box left unchecked, with the reason.
 - Report the path, the requirement count, and the open `[NEEDS CLARIFICATION]` count.
-- Stop here: adversarial review and task bootstrapping belong to `sdd-plan`.
+- Stop here: adversarial review and task bootstrapping are out of scope.

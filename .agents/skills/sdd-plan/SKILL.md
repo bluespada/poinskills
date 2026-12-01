@@ -12,7 +12,7 @@ description: >-
 # SDD Plan
 
 ## Locate the artifact
-- Read `specs/prd/<NNN>-<slug>.md`; with no PRD there is nothing to review, so stop and offer `sdd-prd`.
+- Read `specs/prd/<NNN>-<slug>.md`; with no PRD there is nothing to review, so stop and report the missing input.
 - This skill produces no plan document and no `specs/plan/` directory. Its outputs are the review findings, the goals, and the bootstrap task files.
 - Write task files under `specs/tasks/` only, and update the PRD's `tasks` list to point at them.
 - Ask before creating anything outside `specs/`, and ask before committing.
@@ -32,7 +32,7 @@ description: >-
 - Back-fill the PRD's `tasks` list with the emitted paths, then move the PRD's `updatedAt`.
 
 ## Hard rules
-- Bootstrap only. The user edits the YAML by hand afterwards or asks an agent to edit it; that work belongs to `sdd-tasks`.
+- Bootstrap only. The user edits the YAML by hand afterwards or asks for later graph maintenance; that work is out of scope here.
 - Keep the nine keys in template order, use ISO-8601 UTC timestamps, set `createdAt` once and move `updatedAt` on every write.
 - Never invent a requirement to justify a task; report the gap instead.
 - No code, no branch, no commit without asking.

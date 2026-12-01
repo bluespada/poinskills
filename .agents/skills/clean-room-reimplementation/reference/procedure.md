@@ -60,7 +60,7 @@ Read this before touching the target. It expands the sections in
   implementer never hears the target's side of it.
 
 ## Prose pass
-- Run the unslop pass as a separate review step after the technical content settles.
+- Run a separate prose pass after the technical content settles: preserve meaning and facts, strip machine tells, and leave tables, hashes, codes, addresses, and verbatim quotes byte-identical.
 - Word choice in behavior descriptions shows independent authorship, so strip
   machine tells without shifting meaning. Offsets, hashes, codes, addresses,
   and verbatim quotes stay untouched.

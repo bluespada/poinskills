@@ -26,8 +26,8 @@ How every `how-to-basic` answer is shaped. Read this before composing the final 
 - Simple rules plus past accidents produce the observed behavior. Magic never explains anything.
 - One common wrong belief falls. The exact rule that breaks it is the refutation.
 
-## Against teach-me
+## Scope boundary
 
 - Single-shot grounding before building with a system the operator must touch now belongs here.
-- Multi-round learning with digging and fading help and quizzes toward durable recall belongs to `teach-me` instead.
+- Multi-round learning with digging, fading help, and quizzes toward durable recall is outside this scope.
 - Quizzes and cross-round fading never happen here. The mental model confirms in one sentence, then the build is handed over.

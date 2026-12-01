@@ -34,7 +34,7 @@ description: >-
 - Route questions through the gatekeeper so they return as revised spec entries, never as explanations of target internals.
 - Run target and rebuild on identical inputs and report misses as bare facts like `test 4.12 failed: expected 0x21, got 0x1F`.
 - Pin the edges with property tests and known-answer vectors since two builds sharing a spec gap agree on the wrong answer.
-- Run one prose pass per `../unslop/SKILL.md` on filed prose only, keep tables and hashes byte-identical, and show the rewrite for approval.
+- Run one separate prose pass on filed prose only: preserve meaning and facts, strip machine tells, keep tables and hashes byte-identical, and show the rewrite for approval.
 
 ## Hard rules
 - Never crack, patch, strip license checks, repackage, or re-sign the target.

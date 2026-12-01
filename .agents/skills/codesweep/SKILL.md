@@ -1,6 +1,6 @@
 ---
 name: codesweep
-description: You must use this skill when the user asks to sweep a codebase for bugs or map issues across files without a diff and codereview does not fit. It forces scope on vague asks then reads the surface wide before proving each path top down to its source and sink. It treats all code as untrusted claims and verifies every finding apart and stops on blockers and maps each issue as structure or local with a brief math backed report and no silent fixes.
+description: You must use this skill when the user asks to sweep a codebase for bugs or map issues across files without a bounded diff. It forces scope on vague asks then reads the surface wide before proving each path top down to its source and sink. It treats all code as untrusted claims and verifies every finding apart and stops on blockers and maps each issue as structure or local with a brief math backed report and no silent fixes.
 ---
 
 # Codesweep
@@ -9,7 +9,7 @@ description: You must use this skill when the user asks to sweep a codebase for 
 
 - Use this when the user asks to find bugs across a repo with no diff to review
 - Use this when the user asks to map weak structure or repeated defects across files
-- Skip this when a diff or pull request already bounds the work and codereview fits
+- Skip this when a diff or pull request already bounds the work
 - Skip this for one function or one file asks and answer from the code shown
 - Treat a repo near three to ten files as small and read it whole before scoping
 

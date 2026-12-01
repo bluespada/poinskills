@@ -42,5 +42,5 @@ description: >-
 
 ## What it does not catch
 - A clean-parsing description that triggers on the wrong prompts; that needs eval queries, not a validator.
-- Internal links, orphaned files, and reference-file token bloat; use `skill-validator check --strict` for those.
+- Internal links, orphaned files, and reference-file token bloat; check those by hand or with a repo-level doctor script.
 - Whether the content earns its place — the novelty question no static check answers.
